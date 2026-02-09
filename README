@@ -1,14 +1,14 @@
-# Mary Magdalene Portfolio V1
+   Mary Magdalene Portfolio V1
 *Showcasing my web development projects and skills*
 
 ---
 
-## Description
+   Description
 This is my personal portfolio website, built to highlight my projects, skills, and contact information. It features a clean design, responsive layout, and interactive sections to give visitors an overview of my work.
 
 ---
 
-## Features
+   Features
 - Hero section with a welcome message and background image  
 - Projects section showcasing my work with images and descriptions  
 - Skills section highlighting what I can do  
@@ -17,7 +17,7 @@ This is my personal portfolio website, built to highlight my projects, skills, a
 
 ---
 
-## How to Use
+   How to Use
 1. Open the website in any web browser.  
 2. Navigate through the sections: Home, Skills, Projects, Contact.  
 3. Click on project images or links to learn more.  
@@ -25,17 +25,18 @@ This is my personal portfolio website, built to highlight my projects, skills, a
 
 ---
 
-## Installation
+   Installation
 No installation required — simply open `index.html` in your browser.  
 
 ---
 
-## Contact
+   Contact
 Have questions or want to collaborate? Reach me at:  
 📧 mailto:dmmagdalene98@gmail.com 
 
 ---
 
-## License
+   License
 This portfolio is for personal use and demonstration purposes.
+
 
